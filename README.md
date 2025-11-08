@@ -1,8 +1,13 @@
-# Todo Client (React + Vite)
+# Todo Server (Express + MongoDB)
 
 ## Setup
-1. cd client
+1. cd server
 2. npm install
-3. npm run start
+3. Set MONGO_URI in environment variables or use .env (example provided)
+4. npm start
 
-The client expects the backend API to be available at `/api/todos`. For local development, consider running the server on port 5000 and use a proxy in vite.config or run both with appropriate CORS configuration.
+API endpoints:
+- GET /api/todos
+- POST /api/todos    { text }
+- PUT /api/todos/:id { text?, completed? }
+- DELETE /api/todos/:id
